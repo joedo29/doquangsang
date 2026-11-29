@@ -2,6 +2,8 @@
 
 The personal site of Do Quang Sang (philosophy essays, quotes, poems, the Zezro book and community projects), moved off Strikingly to a static [Astro](https://astro.build) site hosted on Vercel.
 
+**Live (Vercel):** https://doquangsang.vercel.app/
+
 ## Develop
 
 ```bash
@@ -22,9 +24,9 @@ To add a post, create a new `.md` file in `src/content/posts/` with the same fro
 
 ## Deploy (Vercel)
 
-1. On vercel.com, go to **Add New → Project** and import the `doquangsang` GitHub repo.
-2. Leave the defaults (Vercel detects Astro). Every push to `main` deploys to production, and every pull request gets a preview URL.
-3. To go live, add `doquangsang.com` and `www.doquangsang.com` under **Settings → Domains** and point DNS at Vercel.
+The Vercel project is connected to this repo. Every push to `main` deploys to production at https://doquangsang.vercel.app/, and every pull request gets its own preview URL.
+
+1. To go live, add `doquangsang.com` and `www.doquangsang.com` under **Settings → Domains** and point DNS at Vercel.
 
 ## Notes
 

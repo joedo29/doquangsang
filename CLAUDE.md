@@ -1,6 +1,7 @@
 # Project notes for Claude
 
 The doquangsang.com site: static Astro, hosted on Vercel, code on GitHub (`joedo29/doquangsang`).
+Production: https://doquangsang.vercel.app/ (Vercel deploys `main` automatically).
 
 ## Git workflow: standing instruction from the owner
 After every change, without asking first:
