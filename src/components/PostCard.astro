@@ -1,0 +1,20 @@
+---
+import { formatDate, type Post } from '../lib';
+interface Props { post: Post }
+const { post } = Astro.props;
+const { title, date, description, cover, pinned, slug } = post.data;
+---
+
+<a class="post-card" href={`/blog/${slug}`}>
+  <div class="post-card-media">
+    {cover && <img src={cover} alt="" loading="lazy" decoding="async" />}
+  </div>
+  <div class="post-card-body">
+    <div class="post-card-meta">
+      {pinned && <span class="pin">Ghim</span>}
+      <time datetime={date.toISOString()}>{formatDate(date)}</time>
+    </div>
+    <h3>{title}</h3>
+    {description && <p>{description}</p>}
+  </div>
+</a>
