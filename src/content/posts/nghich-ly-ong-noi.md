@@ -17,7 +17,7 @@ pinned: false
 
 <p>Ngụy biện là phép thôi miên của ngôn từ. Đây là một số bài đã viết về chủ đề này.</p>
 
-<p><a href="https://www.doquangsang.com/blog/phuong-phap-luan-de?fbclid=IwAR0ewBCRBXwwd7-gj1ufMiAZk4uTlMHL_rOr0SRYsKiFGaC4z7G-mNXEGq8" target="_blank" rel="noopener noreferrer">https://www.doquangsang.com/blog/phuong-phap-luan-de</a></p>
+<p><a href="/blog/phuong-phap-luan-de">https://www.doquangsang.com/blog/phuong-phap-luan-de</a></p>
 
 <p><a href="https://www.facebook.com/groups/657938774880775/posts/664720597535926/?__cft__%5B0%5D=AZX0Nm1UJOuW8xMolGJ__mY3UXU8jR-a4otyaIN8n1WxCsUurw1c9GTzSzkryrXLjIQUtGTsIy9Lauff38mKmowDVtd6k58YAop-rs8wz9jT4wNkfRr2OYZ2VWZI7mysJbZv8dtOtCmwgebC-X-YdG3Z&amp;__tn__=-UK-R" target="_blank" rel="noopener noreferrer">https://m.facebook.com/groups/657938774880775/permalink/664720597535926/</a> </p>
 

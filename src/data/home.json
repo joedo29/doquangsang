@@ -333,7 +333,8 @@
   "contact": {
     "title": "LIÊN HỆ",
     "email": "quangsangdo@gmail.com",
-    "background": "/images/sections/contact.jpg"
+    "background": "/images/sections/contact.jpg",
+    "formspreeId": ""
   },
   "social": [
     {

@@ -79,6 +79,6 @@ pinned: false
 
 <p>Sang Do (April 10, 2022)</p>
 
-<p>Image by <a href="https://l.facebook.com/l.php?u=http%3A%2F%2FTruththeory.com%2F%3Ffbclid%3DIwAR20nXI1OXKQbtI3edpJU2LBD7LrwLTXeRwoabDTwBfNS8kA329eZKCBnxQ&amp;h=AT1zUr0oJWSGeICvopQm0j2vnYUN-gKY8BhCc9hgfHGF2aDPFzqh9Ex8k-wpC9xS0hnU5SfXb2OEsbL5PpaJ4qZSG2ibRWltzMDS7FEBJvJ0H71rUSXhwhiP3KImsissQIdt&amp;__tn__=-UK-R&amp;c%5B0%5D=AT3_6yDgSVd7uP6bDbeTEif9N4yNsKEOsWrREV1FBDDtrZjmWg4YoafSmiACK-VZEnxMQv84-exemehwVOoQfJRuc2zUHlSTCpJycKQTQR7IGTftpL9Liq1LLCmn2RkZJ19z9TC1FWWsMmyGUcRqD7JdtJi4OgPnhyY" target="_blank" rel="noopener noreferrer">Truththeory.com</a></p>
+<p>Image by <a href="http://Truththeory.com/?fbclid=IwAR20nXI1OXKQbtI3edpJU2LBD7LrwLTXeRwoabDTwBfNS8kA329eZKCBnxQ" target="_blank" rel="noopener noreferrer">Truththeory.com</a></p>
 
 <figure><img src="/images/posts/bay-quy-luat-hermetic/376570_917593.jpg" alt="BẢY QUY LUẬT HERMETIC" width="395" height="494" loading="lazy" /></figure>

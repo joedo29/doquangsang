@@ -16,7 +16,7 @@ npm run build    # static output in dist/
 
 | What | File |
 | --- | --- |
-| Blog posts (20) | `src/content/posts/*.md`: frontmatter (title, date, description, cover, pinned) plus an HTML body |
+| Blog posts (65) | `src/content/posts/*.md`: frontmatter (title, date, description, cover, pinned) plus an HTML body |
 | Homepage text: hero quote, quotes gallery, poems, Zezro, projects, contact, social links | `src/data/home.json` |
 | Images (all downloaded from the old site) | `public/images/` |
 
@@ -30,5 +30,5 @@ The Vercel project is connected to this repo. Every push to `main` deploys to pr
 
 ## Notes
 
-- **Contact form**: it currently opens the visitor's email app with the message filled in, addressed to quangsangdo@gmail.com. To have messages delivered straight to the inbox instead, connect a form service (Formspree, Web3Forms or Resend).
+- **Contact form (Formspree)**: create a form at formspree.io with quangsangdo@gmail.com as the recipient, then paste its form ID (the part after `/f/` in the endpoint, e.g. `xyzabcd`) into `contact.formspreeId` in `src/data/home.json`. Until an ID is set, the form opens the visitor's email app instead.
 - **Zezro book**: the download button still links to the existing Dropbox PDF.
