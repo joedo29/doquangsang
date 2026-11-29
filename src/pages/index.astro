@@ -8,6 +8,9 @@ const posts = await getPosts();
 const featured = posts.slice(0, 6);
 const { hero, quotes, poems, zezro, contact } = home;
 const pub = home.public;
+// Formspree form ID (the part after /f/ in the form's endpoint). Set it in src/data/home.json.
+const formspreeId = (contact as { formspreeId?: string }).formspreeId?.trim();
+const formAction = formspreeId ? `https://formspree.io/f/${formspreeId}` : undefined;
 ---
 
 <Base>
@@ -149,7 +152,9 @@ const pub = home.public;
           <a href={`mailto:${contact.email}`}>{contact.email}</a>
         </p>
       </div>
-      <form class="contact-form" data-contact data-email={contact.email}>
+      <form class="contact-form" data-contact data-email={contact.email} action={formAction} method="POST">
+        <input type="hidden" name="_subject" value="Liên hệ mới từ doquangsang.com" />
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
         <label>
           <span>Name</span>
           <input name="name" type="text" autocomplete="name" required />
@@ -162,8 +167,8 @@ const pub = home.public;
           <span>Message</span>
           <textarea name="message" rows="5" required></textarea>
         </label>
-        <button class="btn btn-dark" type="submit">Submit</button>
-        <p class="form-note" data-note hidden>Thanks for your submission!</p>
+        <button class="btn btn-dark" type="submit" data-submit>Submit</button>
+        <p class="form-note" data-note role="status" aria-live="polite" hidden></p>
       </form>
     </div>
   </section>
@@ -200,15 +205,41 @@ const pub = home.public;
     if (e.key === 'ArrowRight') show(current + 1);
   });
 
-  // ---- Contact form: opens the visitor's email app, pre-filled ----
+  // ---- Contact form: Formspree (AJAX), falling back to the visitor's email app ----
   const form = document.querySelector<HTMLFormElement>('[data-contact]')!;
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const d = new FormData(form);
+  const note = form.querySelector<HTMLElement>('[data-note]')!;
+  const submit = form.querySelector<HTMLButtonElement>('[data-submit]')!;
+  const setNote = (text: string, error = false) => {
+    note.textContent = text;
+    note.classList.toggle('error', error);
+    note.hidden = false;
+  };
+  const openMail = (d: FormData) => {
     const subject = `Liên hệ từ website – ${d.get('name')}`;
     const body = `${d.get('message')}\n\n— ${d.get('name')} (${d.get('email')})`;
     window.location.href = `mailto:${form.dataset.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    form.querySelector<HTMLElement>('[data-note]')!.hidden = false;
+  };
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const d = new FormData(form);
+    if (!form.getAttribute('action')) {
+      openMail(d);
+      setNote('Thanks for your submission!');
+      return;
+    }
+    submit.disabled = true;
+    submit.textContent = 'Sending…';
+    try {
+      const res = await fetch(form.action, { method: 'POST', body: d, headers: { Accept: 'application/json' } });
+      if (!res.ok) throw new Error(String(res.status));
+      form.reset();
+      setNote('Thanks for your submission! Cảm ơn bạn đã liên hệ.');
+    } catch {
+      setNote(`Gửi không thành công. Vui lòng thử lại hoặc email trực tiếp: ${form.dataset.email}`, true);
+    } finally {
+      submit.disabled = false;
+      submit.textContent = 'Submit';
+    }
   });
 </script>
 
@@ -634,6 +665,20 @@ const pub = home.public;
     margin: 0;
     color: var(--green-ink);
     font-weight: 500;
+  }
+  .form-note.error {
+    color: #b3261e;
+  }
+  .contact-form .btn:disabled {
+    opacity: 0.6;
+    cursor: wait;
+  }
+  .hp {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
   }
   @media (max-width: 860px) {
     .contact-inner {

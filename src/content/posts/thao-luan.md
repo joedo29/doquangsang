@@ -75,7 +75,7 @@ pinned: false
 
 <p>Tôi xin phân tích tuần tự như sau:</p>
 
-<p>“sống vì hạnh phúc chính đáng của người khác thì mình sẽ có nhiều hạnh phúc nhất” – kết luận này tôi đã giải thích ở đây. https://m.facebook.com/groups/657938774880775/permalink/663235961017723/</p>
+<p>“sống vì hạnh phúc chính đáng của người khác thì mình sẽ có nhiều hạnh phúc nhất” – kết luận này tôi đã giải thích ở đây. <a href="https://m.facebook.com/groups/657938774880775/permalink/663235961017723/" target="_blank" rel="noopener noreferrer">https://m.facebook.com/groups/657938774880775/permalink/663235961017723/</a></p>
 
 <p>Tức người khác có nhiều hạnh phúc chính đáng thì chính mình sẽ có nhiều hạnh phúc nhất -&gt; Để nhiều người có nhiều hạnh phúc chính đáng thì chúng ta phải có 1 môi trường mà bất kỳ ai khi sinh ra là con người đều phải có được nhu cầu cơ bản (quyền sống) và nhân quyền (quyền làm người).</p>
 
@@ -307,7 +307,7 @@ pinned: false
 
 <p>Nhiều phần tương đồng với "nguyên liệu thô" trong bài SỐ PHẬN được vũ trụ cung cấp nhiều hơn ban đầu.</p>
 
-<p>https://m.facebook.com/groups/657938774880775/permalink/701835500491102/</p>
+<p><a href="https://m.facebook.com/groups/657938774880775/permalink/701835500491102/" target="_blank" rel="noopener noreferrer">https://m.facebook.com/groups/657938774880775/permalink/701835500491102/</a></p>
 
 <p>+ May mắn có phần đóng góp từ bản thân với mức độ từ rất nhỏ, trung bình đến vô cùng lớn.</p>
 
@@ -343,7 +343,7 @@ pinned: false
 
 <p>B: Thiện là lấy hạnh phúc "chính đáng"của người khác làm hạnh phúc của bản thân. Ác là bất chấp người khác để bản thân có được hạnh phúc.</p>
 
-<p>https://m.facebook.com/groups/657938774880775/permalink/709987096342609/</p>
+<p><a href="https://m.facebook.com/groups/657938774880775/permalink/709987096342609/" target="_blank" rel="noopener noreferrer">https://m.facebook.com/groups/657938774880775/permalink/709987096342609/</a></p>
 
 <p>A: Vậy nguyên nhân của Thiện là gì và nguyên nhân của Ác là gì?</p>
 
@@ -395,7 +395,7 @@ pinned: false
 
 <p>Nhất là kiến thức con người thời đó còn hạn chế hơn thời bây giờ. Nếu Ngài nói về các kiến thức khác của Vũ trụ, nguồn gốc của Vũ trụ thì sao họ tiếp thu hết được. Một nắm lá còn tiếp thu chưa xong sao nói về cả 1 rừng lá được. </p>
 
-<p><a href="https://l.facebook.com/l.php?u=https%3A%2F%2Flangmai.org%2Ftang-kinh-cac%2Fvien-sach%2Fthien-tap%2Fduong-xua-may-trang%2Fchuong-46-nam-la-simapa%2F%3Ffbclid%3DIwAR3e0OEAxZU1T8ypQ3ZkEZR9x5Q640GvEdyGKeKINPsLv9uJtxvLrNF_L78&amp;h=AT2qsS4sjEFs30N3hBuhAHYf-tqWV5zwt2TNo_V9vQUzQVKFeasi3oX9BKPjhjNxV96-gDvc9Yd3XIgRAKuokfqco9F-1wkuNufusw1X8qcHzeVy_BUvXaRPNStWFmmzCJqqIF3EnKu3vsNitubM&amp;__tn__=-UK-R&amp;c%5B0%5D=AT2B36_0O9rebgMhFksHQvPGcgwIbsL9Izk1AVoU2CrdQ0tvvCu91-u6ngpshxa6XHUBGozHoa0OK3kAnTDZYuFMnRnx-wPVRTJV5-1pM0XZKBc31UE1A0TgkeW16IVlgN5N2tI5kJ6T8xCO73aIefwhDXIqDls6oBc" target="_blank" rel="noopener noreferrer">https://langmai.org/.../duong.../chuong-46-nam-la-simapa/</a> </p>
+<p><a href="https://langmai.org/tang-kinh-cac/vien-sach/thien-tap/duong-xua-may-trang/chuong-46-nam-la-simapa/?fbclid=IwAR3e0OEAxZU1T8ypQ3ZkEZR9x5Q640GvEdyGKeKINPsLv9uJtxvLrNF_L78" target="_blank" rel="noopener noreferrer">https://langmai.org/.../duong.../chuong-46-nam-la-simapa/</a> </p>
 
 <p>Do đó, khi các đệ tử nhiều lần hỏi Đức Phật về nguồn gốc của Vũ trụ, Ngài đều không trả lời. Và Đức Phật chưa bao giờ dành 1 bài chuyên thuyết giảng, giải thích về nguồn gốc của Vũ trụ cả. </p>
 
@@ -555,7 +555,7 @@ pinned: false
 
 <p>Nếu bạn muốn hiểu hơn về các quan điểm khác của tôi, bạn có thể đọc sách này:</p>
 
-<p><a href="https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.dropbox.com%2Fs%2Fkg8xv3rex3xmy8r%2FZEZRO%3Ffbclid%3DIwAR3VQfjJnSXaYzH-axYLm-gJMWEPL1u68OOiCbdDirWwlRttk4Rn2wHP1Cs&amp;h=AT3nG2ghGaKgLkmEyGhYRdVt42IQ4Sudfbx56xEx0QfoTqfNuJ3coNMa6ugCtwOwnvYwKOnNQBtGV0qbgewRA9sQ0Ed7gtakhcAVVfcW64QSUksXzM3eq6l5GDZeI_OP0uY9vpEdBKaxqmwBg1j3&amp;__tn__=-UK-R&amp;c%5B0%5D=AT27zRQYlzL9oEosdL69GY1z31TeUZ70ikjAtk7aA7GXPIccIv-cYJg0UdRfCOTW9HomTIVRg3q26vzXCatPBVH-Pmd1YEgwPIYIIWGmwmmR628omgPKLtbxxwAqi0B9aElANFjiX0jwJ8PThSzMlBPKHY8Jp15tLYc" target="_blank" rel="noopener noreferrer">https://www.dropbox.com/s/kg8xv3rex3xmy8r/ZEZRO</a> (V) Ver2.pdf?dl=0</p>
+<p><a href="https://www.dropbox.com/s/kg8xv3rex3xmy8r/ZEZRO?fbclid=IwAR3VQfjJnSXaYzH-axYLm-gJMWEPL1u68OOiCbdDirWwlRttk4Rn2wHP1Cs" target="_blank" rel="noopener noreferrer">https://www.dropbox.com/s/kg8xv3rex3xmy8r/ZEZRO</a> (V) Ver2.pdf?dl=0</p>
 
 <p>A: Em nghĩ chỉ có Phật giáo là đi theo con đường Trung đạo. Sao anh không đi theo Phật giáo mà lại tự tìm con đường đi riêng của mình?</p>
 
