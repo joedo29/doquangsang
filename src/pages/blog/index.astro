@@ -1,0 +1,23 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import { getPosts } from '../../lib';
+const posts = await getPosts();
+---
+
+<Base title="Philosophy" description="Tất cả bài viết triết học của Do Quang Sang.">
+  <section class="article-hero">
+    <div class="container">
+      <a class="back-link" href="/">← Trang chủ</a>
+      <h1>Philosophy</h1>
+      <p class="article-meta">{posts.length} bài viết</p>
+    </div>
+  </section>
+  <section class="section" style="padding-top:64px">
+    <div class="container">
+      <div class="post-grid">
+        {posts.map((post) => <PostCard post={post} />)}
+      </div>
+    </div>
+  </section>
+</Base>

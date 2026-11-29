@@ -1,0 +1,117 @@
+---
+import '../styles/global.css';
+import home from '../data/home.json';
+
+interface Props {
+  title?: string;
+  description?: string;
+  image?: string | null;
+  type?: 'website' | 'article';
+}
+
+const {
+  title,
+  description = home.hero.quote,
+  image = home.ogImage,
+  type = 'website',
+} = Astro.props;
+
+const fullTitle = title ? `${title} | Do Quang Sang` : 'Do Quang Sang';
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const ogImage = new URL(image ?? home.ogImage, Astro.site);
+const isHome = Astro.url.pathname === '/';
+const nav = [
+  ['PHILOSOPHY', 'philosophy'],
+  ['QUOTES', 'quotes'],
+  ['POEMS', 'poems'],
+  ['ZEZRO', 'zezro'],
+  ['PUBLIC', 'public'],
+  ['CONTACT', 'contact'],
+];
+const year = new Date().getFullYear();
+---
+
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content={type} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class={isHome ? 'is-home' : ''}>
+    <a class="skip" href="#main">Bỏ qua điều hướng</a>
+    <header class="site-header" data-header>
+      <div class="container header-inner">
+        <a class="brand" href="/" aria-label="Do Quang Sang – Trang chủ">
+          <img src="/images/brand/logo-mark.png" alt="" width="227" height="180" /><span class="brand-name">Do Quang Sang</span>
+        </a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+          <span class="sr-only">Menu</span>
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+        <nav id="site-nav" class="site-nav" data-nav>
+          {nav.map(([label, id]) => <a href={`/#${id}`}>{label}</a>)}
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-title">{home.socialTitle}</p>
+        <ul class="social">
+          {
+            home.social.map((s) => (
+              <li>
+                <a href={s.url} target="_blank" rel="noopener noreferrer">
+                  {s.name}
+                </a>
+              </li>
+            ))
+          }
+          <li><a href={`mailto:${home.contact.email}`}>Email</a></li>
+        </ul>
+        <p class="copyright">© 2019–{year} Do Quang Sang</p>
+      </div>
+    </footer>
+
+    <script>
+      const header = document.querySelector<HTMLElement>('[data-header]')!;
+      const toggle = document.querySelector<HTMLButtonElement>('[data-nav-toggle]')!;
+      const nav = document.querySelector<HTMLElement>('[data-nav]')!;
+      const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 40);
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+      toggle.addEventListener('click', () => {
+        const open = toggle.getAttribute('aria-expanded') !== 'true';
+        toggle.setAttribute('aria-expanded', String(open));
+        nav.classList.toggle('open', open);
+      });
+      nav.addEventListener('click', (e) => {
+        if ((e.target as HTMLElement).closest('a')) {
+          toggle.setAttribute('aria-expanded', 'false');
+          nav.classList.remove('open');
+        }
+      });
+    </script>
+  </body>
+</html>

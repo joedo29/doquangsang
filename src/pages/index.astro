@@ -1,0 +1,647 @@
+---
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import home from '../data/home.json';
+import { getPosts } from '../lib';
+
+const posts = await getPosts();
+const featured = posts.slice(0, 6);
+const { hero, quotes, poems, zezro, contact } = home;
+const pub = home.public;
+---
+
+<Base>
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <img class="hero-bg" src={hero.image} alt="" fetchpriority="high" />
+    <div class="hero-overlay"></div>
+    <div class="container hero-inner">
+      <img class="hero-mark" src="/images/brand/logo-mark.png" alt="" width="227" height="180" />
+      <blockquote class="hero-quote">
+        <p>“{hero.quote}”</p>
+      </blockquote>
+      <p class="hero-sign">— Do Quang Sang</p>
+    </div>
+    <a class="scroll-cue" href="#philosophy" aria-label="Cuộn xuống">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- PHILOSOPHY -->
+  <section class="section" id="philosophy">
+    <div class="container">
+      <div class="section-head split">
+        <div>
+          <span class="eyebrow">Philosophy</span>
+          <h2 class="section-title">Bài viết</h2>
+        </div>
+        <a class="btn btn-dark" href="/blog">More Posts →</a>
+      </div>
+      <div class="post-grid">
+        {featured.map((post) => <PostCard post={post} />)}
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTES -->
+  <section class="section section-dark" id="quotes">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Quotes</span>
+        <h2 class="section-title">{quotes.title}</h2>
+        <p>{quotes.items.length} trích dẫn · bấm vào ảnh để xem đầy đủ</p>
+      </div>
+      <ul class="quote-grid" data-gallery>
+        {
+          quotes.items.map((q, i) => (
+            <li>
+              <button type="button" class="quote-item" data-index={i} aria-label={`Xem: ${q.caption || 'trích dẫn ' + (i + 1)}`}>
+                <img src={q.image} alt={q.description || q.caption} width={q.width} height={q.height} loading="lazy" decoding="async" />
+              </button>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+    <dialog class="lightbox" data-lightbox aria-label="Trích dẫn">
+      <button type="button" class="lb-close" data-close aria-label="Đóng">×</button>
+      <button type="button" class="lb-nav lb-prev" data-prev aria-label="Trước">‹</button>
+      <img data-lb-img alt="" />
+      <button type="button" class="lb-nav lb-next" data-next aria-label="Tiếp">›</button>
+      <p class="lb-count" data-lb-count></p>
+    </dialog>
+  </section>
+
+  <!-- POEMS -->
+  <section class="section" id="poems">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Poems</span>
+        <h2 class="section-title">Thơ</h2>
+      </div>
+      <div class="poem-grid">
+        {
+          poems.map((p) => (
+            <article class="poem">
+              <div class="poem-media">
+                {p.image && <img src={p.image} alt="" loading="lazy" decoding="async" />}
+                <h3>{p.title}</h3>
+              </div>
+              <div class="poem-body">
+                {p.lines.map((l) => <p>{l}</p>)}
+              </div>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- ZEZRO -->
+  <section class="cta" id="zezro">
+    <img class="cta-bg" src={zezro.image} alt="" loading="lazy" />
+    <div class="cta-overlay"></div>
+    <div class="container cta-inner">
+      <span class="eyebrow">{zezro.eyebrow}</span>
+      <h2 class="cta-title">{zezro.title}</h2>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href={zezro.url} target="_blank" rel="noopener noreferrer">{zezro.button} ↓</a>
+        <a class="btn" href="/blog/zezro-la-gi">Zezro là gì?</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PUBLIC -->
+  <section class="section section-dark public" id="public">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Public</span>
+        <h2 class="section-title">{pub.title}</h2>
+        <p>{pub.subtitle}</p>
+      </div>
+      <div class="projects">
+        {
+          pub.projects.map((p, i) => (
+            <article class={`project ${i % 2 ? 'reverse' : ''}`}>
+              <div class="project-media">
+                <img src={p.image} alt={p.title} loading="lazy" decoding="async" />
+              </div>
+              <div class="project-body">
+                <span class="project-num">0{i + 1}</span>
+                <h3>{p.title}</h3>
+                <p class="project-sub">{p.subtitle}</p>
+                <div class="project-text" set:html={p.body} />
+              </div>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container contact-inner">
+      <div>
+        <span class="eyebrow">Contact</span>
+        <h2 class="section-title">{contact.title}</h2>
+        <p class="contact-lead">
+          <a href={`mailto:${contact.email}`}>{contact.email}</a>
+        </p>
+      </div>
+      <form class="contact-form" data-contact data-email={contact.email}>
+        <label>
+          <span>Name</span>
+          <input name="name" type="text" autocomplete="name" required />
+        </label>
+        <label>
+          <span>Email</span>
+          <input name="email" type="email" autocomplete="email" required />
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <button class="btn btn-dark" type="submit">Submit</button>
+        <p class="form-note" data-note hidden>Thanks for your submission!</p>
+      </form>
+    </div>
+  </section>
+</Base>
+
+<script>
+  // ---- Quote lightbox ----
+  const dialog = document.querySelector<HTMLDialogElement>('[data-lightbox]')!;
+  const img = dialog.querySelector<HTMLImageElement>('[data-lb-img]')!;
+  const count = dialog.querySelector<HTMLElement>('[data-lb-count]')!;
+  const items = [...document.querySelectorAll<HTMLButtonElement>('[data-gallery] .quote-item')];
+  let current = 0;
+  const show = (i: number) => {
+    current = (i + items.length) % items.length;
+    const src = items[current].querySelector('img')!;
+    img.src = src.currentSrc || src.src;
+    img.alt = src.alt;
+    count.textContent = `${current + 1} / ${items.length}`;
+  };
+  items.forEach((b, i) =>
+    b.addEventListener('click', () => {
+      show(i);
+      dialog.showModal();
+    }),
+  );
+  dialog.querySelector('[data-prev]')!.addEventListener('click', () => show(current - 1));
+  dialog.querySelector('[data-next]')!.addEventListener('click', () => show(current + 1));
+  dialog.querySelector('[data-close]')!.addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', (e) => {
+    if (e.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') show(current - 1);
+    if (e.key === 'ArrowRight') show(current + 1);
+  });
+
+  // ---- Contact form: opens the visitor's email app, pre-filled ----
+  const form = document.querySelector<HTMLFormElement>('[data-contact]')!;
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const d = new FormData(form);
+    const subject = `Liên hệ từ website – ${d.get('name')}`;
+    const body = `${d.get('message')}\n\n— ${d.get('name')} (${d.get('email')})`;
+    window.location.href = `mailto:${form.dataset.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    form.querySelector<HTMLElement>('[data-note]')!.hidden = false;
+  });
+</script>
+
+<style>
+  /* Hero */
+  .hero {
+    position: relative;
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    color: var(--on-dark);
+    background: var(--ink);
+    overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: slowzoom 30s ease-out both;
+  }
+  @keyframes slowzoom {
+    from { transform: scale(1.08); }
+    to { transform: scale(1); }
+  }
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse at center, rgba(20, 21, 23, 0.35), rgba(20, 21, 23, 0.85)),
+      linear-gradient(180deg, rgba(20, 21, 23, 0.6), rgba(20, 21, 23, 0.2) 40%, rgba(20, 21, 23, 0.9));
+  }
+  .hero-inner {
+    position: relative;
+    text-align: center;
+    padding-top: var(--header-h);
+    padding-bottom: 80px;
+    max-width: 980px;
+  }
+  .hero-mark {
+    width: 56px;
+    height: auto;
+    margin: 0 auto 36px;
+  }
+  .hero-quote {
+    margin: 0;
+  }
+  .hero-quote p {
+    font-family: var(--serif);
+    font-size: clamp(1.7rem, 4.4vw, 3.3rem);
+    line-height: 1.3;
+    font-weight: 400;
+    font-style: italic;
+    margin: 0;
+    text-wrap: balance;
+  }
+  .hero-sign {
+    margin-top: 28px;
+    color: var(--green);
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+  .scroll-cue {
+    position: absolute;
+    bottom: 28px;
+    left: 50%;
+    translate: -50% 0;
+    width: 26px;
+    height: 42px;
+    border: 1.5px solid rgba(255, 255, 255, 0.5);
+    border-radius: 14px;
+  }
+  .scroll-cue span {
+    position: absolute;
+    top: 8px;
+    left: 50%;
+    width: 3px;
+    height: 8px;
+    margin-left: -1.5px;
+    border-radius: 2px;
+    background: var(--green);
+    animation: cue 1.8s infinite;
+  }
+  @keyframes cue {
+    0% { opacity: 0; transform: translateY(0); }
+    40% { opacity: 1; }
+    100% { opacity: 0; transform: translateY(14px); }
+  }
+
+  /* Philosophy */
+  #philosophy {
+    background-color: var(--paper);
+  }
+  .split {
+    max-width: none;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .split .section-title {
+    margin-bottom: 0;
+  }
+
+  /* Quotes */
+  .quote-grid {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+  @media (max-width: 960px) {
+    .quote-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+  @media (max-width: 560px) {
+    .quote-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  }
+  .quote-item {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: var(--ink-2);
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: zoom-in;
+    aspect-ratio: 1;
+  }
+  .quote-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 35%;
+    transition: transform 0.5s, opacity 0.3s;
+  }
+  .quote-item:hover img {
+    transform: scale(1.03);
+  }
+  .lightbox {
+    border: 0;
+    padding: 0;
+    background: transparent;
+    max-width: 100vw;
+    max-height: 100vh;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+  }
+  .lightbox[open] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .lightbox::backdrop {
+    background: rgba(10, 10, 12, 0.92);
+  }
+  .lightbox img {
+    max-width: min(92vw, 1100px);
+    max-height: 86vh;
+    width: auto;
+    border-radius: 8px;
+  }
+  .lb-close,
+  .lb-nav {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 999px;
+    width: 48px;
+    height: 48px;
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .lb-close:hover,
+  .lb-nav:hover {
+    background: var(--green);
+    color: var(--ink);
+  }
+  .lb-close {
+    top: 20px;
+    right: 20px;
+  }
+  .lb-prev {
+    left: 20px;
+  }
+  .lb-next {
+    right: 20px;
+  }
+  .lb-count {
+    position: absolute;
+    bottom: 16px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    color: var(--on-dark-muted);
+    font-size: 0.85rem;
+    margin: 0;
+  }
+  @media (max-width: 640px) {
+    .lb-nav {
+      top: auto;
+      bottom: 12px;
+    }
+    .lb-count {
+      bottom: 26px;
+    }
+  }
+
+  /* Poems */
+  .poem-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    align-items: start;
+  }
+  .poem {
+    background: #fff;
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--line);
+  }
+  .poem-media {
+    position: relative;
+    aspect-ratio: 16 / 8;
+    background: var(--ink);
+    display: flex;
+    align-items: flex-end;
+  }
+  .poem-media img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .poem-media::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 30%, rgba(20, 21, 23, 0.85));
+  }
+  .poem-media h3 {
+    position: relative;
+    z-index: 1;
+    color: #fff;
+    font-size: 1.6rem;
+    margin: 0;
+    padding: 20px 26px;
+    letter-spacing: 0.04em;
+  }
+  .poem-body {
+    padding: 26px 26px 30px;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 1.06rem;
+    line-height: 1.75;
+  }
+  .poem-body p {
+    margin: 0;
+  }
+  @media (max-width: 760px) {
+    .poem-grid { grid-template-columns: 1fr; }
+  }
+
+  /* Zezro CTA */
+  .cta {
+    position: relative;
+    padding: 160px 0;
+    color: var(--on-dark);
+    background: var(--ink);
+    text-align: center;
+    overflow: hidden;
+  }
+  .cta-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .cta-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(20, 21, 23, 0.55), rgba(20, 21, 23, 0.8));
+  }
+  .cta-inner {
+    position: relative;
+  }
+  .cta .eyebrow {
+    color: var(--green);
+  }
+  .cta-title {
+    font-size: clamp(2.6rem, 7vw, 5rem);
+    margin: 0 0 36px;
+  }
+  .cta-actions {
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  /* Public */
+  .projects {
+    display: flex;
+    flex-direction: column;
+    gap: 72px;
+  }
+  .project {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+    align-items: center;
+  }
+  .project.reverse .project-media {
+    order: 2;
+  }
+  .project-media {
+    border-radius: var(--radius);
+    overflow: hidden;
+    background: var(--ink-2);
+    aspect-ratio: 4 / 3;
+  }
+  .project-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .project-num {
+    font-family: var(--serif);
+    color: var(--green);
+    font-size: 0.95rem;
+    letter-spacing: 0.1em;
+  }
+  .project h3 {
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    margin: 6px 0 4px;
+  }
+  .project-sub {
+    color: var(--green);
+    font-family: var(--serif);
+    font-style: italic;
+    margin: 0 0 16px;
+  }
+  .project-text :global(p) {
+    color: var(--on-dark-muted);
+    margin: 0 0 1em;
+  }
+  @media (max-width: 860px) {
+    .project {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+    .project.reverse .project-media {
+      order: 0;
+    }
+  }
+
+  /* Contact */
+  .contact {
+    background: var(--paper-2);
+  }
+  .contact-inner {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 64px;
+    align-items: start;
+  }
+  .contact-lead a {
+    font-family: var(--serif);
+    font-size: 1.3rem;
+    color: var(--green-ink);
+    text-underline-offset: 4px;
+    overflow-wrap: anywhere;
+  }
+  .contact-form {
+    display: grid;
+    gap: 18px;
+    background: #fff;
+    padding: 32px;
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+  }
+  .contact-form label {
+    display: grid;
+    gap: 6px;
+  }
+  .contact-form label span {
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .contact-form input,
+  .contact-form textarea {
+    font: inherit;
+    padding: 12px 14px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--paper);
+    color: var(--text);
+    resize: vertical;
+  }
+  .contact-form input:focus,
+  .contact-form textarea:focus {
+    outline: 2px solid var(--green-ink);
+    outline-offset: 0;
+    border-color: transparent;
+  }
+  .contact-form .btn {
+    justify-self: start;
+  }
+  .form-note {
+    margin: 0;
+    color: var(--green-ink);
+    font-weight: 500;
+  }
+  @media (max-width: 860px) {
+    .contact-inner {
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+    .contact-form {
+      padding: 22px;
+    }
+  }
+</style>

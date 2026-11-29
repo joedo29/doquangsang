@@ -1,0 +1,353 @@
+{
+  "logo": "/images/brand/L_pmbv0d.png",
+  "ogImage": "/images/brand/og-logo.png",
+  "hero": {
+    "quote": "Xã hội loài người hình thành bởi tư tưởng, vận hành bởi tư tưởng, và thay đổi bởi tư tưởng.",
+    "image": "/images/sections/hero.jpg"
+  },
+  "philosophy": {
+    "title": "PHILOSOPHY",
+    "background": "/images/sections/pattern.jpg"
+  },
+  "quotes": {
+    "title": "Philosophical Quotes",
+    "items": [
+      {
+        "image": "/images/quotes/625348_342025.jpg",
+        "caption": "Giáo dục, nguồn gốc tiền bạc",
+        "description": "Xã hội có hệ thống giáo dục yếu kém. con đường quyền lực",
+        "width": 800,
+        "height": 800
+      },
+      {
+        "image": "/images/quotes/256484_487692.jpg",
+        "caption": "tình yêu, hiếu thảo, biết ơn",
+        "description": "tình yêu, hiếu thảo, biết ơn, nhân cách. trí tuệ",
+        "width": 660,
+        "height": 1344
+      },
+      {
+        "image": "/images/quotes/68950_789864.png",
+        "caption": "nỗi cô đơn. bình yên, sợ hãi",
+        "description": "nỗi cô đơn. bình yên, sợ hãi",
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "image": "/images/quotes/737987_223353.jpg",
+        "caption": "cho đi. sống thật lòng",
+        "description": "cho đi. sống thật lòng, chia sẻ, hỏi",
+        "width": 679,
+        "height": 1512
+      },
+      {
+        "image": "/images/quotes/746083_37664.png",
+        "caption": "niềm tin, thượng đế",
+        "description": "niềm tin, thượng đế, chính mình",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "image": "/images/quotes/271624_126865.jpg",
+        "caption": "Tôn giáo. xấu, tốt",
+        "description": "Tôn giáo. xấu, tốt",
+        "width": 1002,
+        "height": 1405
+      },
+      {
+        "image": "/images/quotes/391988_659570.jpg",
+        "caption": "địa vị, tiền bạc, quyền lực",
+        "description": "địa vị, tiền bạc, quyền lực. danh tiếng, tai tiếng",
+        "width": 800,
+        "height": 800
+      },
+      {
+        "image": "/images/quotes/391552_898668.jpg",
+        "caption": "nỗi lo sợ",
+        "description": "giải quyết các vấn đề trong cuộc sống hơn là tìm cách sống",
+        "width": 843,
+        "height": 843
+      },
+      {
+        "image": "/images/quotes/777231_774400.jpg",
+        "caption": "yêu, ghét",
+        "description": "yêu, ghét",
+        "width": 800,
+        "height": 800
+      },
+      {
+        "image": "/images/quotes/333409_833867.jpg",
+        "caption": "động lực thôi thúc",
+        "description": "tình yêu. sự sợ hãi",
+        "width": 800,
+        "height": 800
+      },
+      {
+        "image": "/images/quotes/432663_211745.jpg",
+        "caption": "tình yêu, lòng trắc ẩn",
+        "description": "tình yêu, lòng trắc ẩn",
+        "width": 800,
+        "height": 800
+      },
+      {
+        "image": "/images/quotes/425428_160990.png",
+        "caption": "",
+        "description": "",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "image": "/images/quotes/250338_474358.png",
+        "caption": "nô lệ, dục vọng",
+        "description": "nô lệ, dục vọng",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "image": "/images/quotes/178860_57646.jpg",
+        "caption": "hiểu chính bạn",
+        "description": "hiểu chính bạn, hiểu thế giới",
+        "width": 843,
+        "height": 843
+      },
+      {
+        "image": "/images/quotes/556362_133268.jpg",
+        "caption": "sợ hãi, nóng giận",
+        "description": "sợ hãi, nóng giận, nô lệ, ông chủ",
+        "width": 800,
+        "height": 800
+      },
+      {
+        "image": "/images/quotes/428201_555557.jpg",
+        "caption": "tĩnh lặng, tâm hồn",
+        "description": "tĩnh lặng, tâm hồn",
+        "width": 843,
+        "height": 1124
+      },
+      {
+        "image": "/images/quotes/872234_838715.jpg",
+        "caption": "học hỏi. tranh luận",
+        "description": "học hỏi. tranh luận, chiến thắng, thua cuộc, yếu thế",
+        "width": 800,
+        "height": 800
+      },
+      {
+        "image": "/images/quotes/879277_408456.jpg",
+        "caption": "thánh nhân, tối ưu",
+        "description": "vũ trụ ban tặng, thánh nhân",
+        "width": 800,
+        "height": 800
+      },
+      {
+        "image": "/images/quotes/511503_329448.jpg",
+        "caption": "sống thật lòng",
+        "description": "kim cương, rác rưởi",
+        "width": 843,
+        "height": 843
+      },
+      {
+        "image": "/images/quotes/371182_898288.jpg",
+        "caption": "kém cỏi, điểm mạnh",
+        "description": "kém cỏi, điểm mạnh, điểm yếu",
+        "width": 843,
+        "height": 843
+      },
+      {
+        "image": "/images/quotes/101828_378400.jpg",
+        "caption": "chân thành xin lỗi",
+        "description": "cái tôi",
+        "width": 800,
+        "height": 800
+      },
+      {
+        "image": "/images/quotes/518743_899213.jpg",
+        "caption": "chiến tranh",
+        "description": "con người, trí tuệ, tham dục, từ bi",
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "image": "/images/quotes/154551_850340.jpg",
+        "caption": "bi quan",
+        "description": "khuyết tật",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "image": "/images/quotes/519424_111454.jpg",
+        "caption": "bị coi rẻ, thờ ơ",
+        "description": "kẻ yếu, thờ ơ, dân tộc, nỗi buồn",
+        "width": 800,
+        "height": 800
+      },
+      {
+        "image": "/images/quotes/152718_729530.jpg",
+        "caption": "sự thật",
+        "description": "sự thật",
+        "width": 1080,
+        "height": 1668
+      },
+      {
+        "image": "/images/quotes/357140_645082.png",
+        "caption": "",
+        "description": "",
+        "width": 1728,
+        "height": 2304
+      },
+      {
+        "image": "/images/quotes/474092_270110.jpg",
+        "caption": "quả ngọt, gieo hạt",
+        "description": "quả ngọt, gieo hạt",
+        "width": 843,
+        "height": 1193
+      },
+      {
+        "image": "/images/quotes/900247_861456.jpg",
+        "caption": "tôn thờ, tiền bạc",
+        "description": "tỷ phú, quỳ gối, tiền bạc, thánh nhân",
+        "width": 1004,
+        "height": 591
+      },
+      {
+        "image": "/images/quotes/762245_959792.jpg",
+        "caption": "mất phương hướng",
+        "description": "thức dậy, uể oải",
+        "width": 800,
+        "height": 800
+      },
+      {
+        "image": "/images/quotes/373812_599063.jpg",
+        "caption": "nhiệm kỳ làm người",
+        "description": "nhiệm kỳ làm người",
+        "width": 843,
+        "height": 1193
+      }
+    ]
+  },
+  "poems": [
+    {
+      "title": "HẠT ĐỜI",
+      "lines": [
+        "Đời là bể khổ",
+        "Sau đời là bể khổ",
+        "Trước đời là bể khổ",
+        "Mãi mãi chìm trong khổ",
+        "May mắn ta có cuộc đời",
+        "Vui sướng ta có cuộc đời",
+        "Tiền kiếp ta an lạc",
+        "Hậu kiếp ta hân hoan",
+        "Trong khổ có sướng",
+        "Trong sướng có khổ",
+        "Cứ chìm trong vô minh",
+        "Tự trách mình u mê",
+        "Ta gieo hạt thiện vào đời",
+        "Đời cho ta quả bình an",
+        "Ta gieo hạt phúc vào đời",
+        "Đời cho ta quả hân hoan",
+        "Ta gieo hạt bi vào đời",
+        "Đời cho ta quả khổ",
+        "Ta gieo hạt love❤ vào đời",
+        "Đời cho ta quả tâm giao."
+      ],
+      "image": "/images/poems/poem-1.jpg"
+    },
+    {
+      "title": "TỒN TẠI",
+      "lines": [
+        "Vẫn còn buồn là vẫn còn vui",
+        "Vẫn còn khóc là vẫn còn cười",
+        "Vẫn còn thương là vẫn còn giận",
+        "Vẫn còn hận là vẫn còn yêu",
+        "Vẫn còn kiêu là vẫn còn mờ",
+        "Vẫn còn khờ là vẫn còn khôn",
+        "Vẫn còn nôn là vẫn còn chậm",
+        "Vẫn còn phúc là vẫn còn họa",
+        "Vẫn còn tham là vẫn còn chấp",
+        "Vẫn còn ngày là vẫn còn đêm",
+        "Vẫn còn trăn trở là vẫn còn thức",
+        "Vẫn còn đức là vẫn còn đạo",
+        "Vẫn còn tự trọng là vẫn còn uy nghi",
+        "Vẫn còn tư duy là vẫn còn tồn tại."
+      ],
+      "image": "/images/poems/poem-2.jpg"
+    },
+    {
+      "title": "CUỐI XUỐNG",
+      "lines": [
+        "Cuối xuống để thấy mặt đất",
+        "Cuối xuống để khuất mặt trời",
+        "Cuối xuống để giấu giọt lệ rơi",
+        "Cuối xuống để cười với em nhỏ",
+        "Cuối xuống để mở lời xin lỗi",
+        "Cuối xuống để nói lời cảm ơn",
+        "Cuối xuống để lau chân mẹ già",
+        "Cuối xuống để thấy mình nhỏ bé."
+      ],
+      "image": "/images/poems/49902_608375.jpg"
+    },
+    {
+      "title": "MỘT ĐỜI",
+      "lines": [
+        "Một đời đến và đi như cơn gió",
+        "Một đời giọt nước mắt ai kia",
+        "Một đời nụ cười trên môi nở",
+        "Một đời cô độc giữa người người",
+        "Một đời trôi qua trong tiếc nuối",
+        "Một đời còn lại chút tâm giao"
+      ],
+      "image": "/images/poems/poem-4.jpg"
+    }
+  ],
+  "zezro": {
+    "eyebrow": "Download Now",
+    "title": "Zezro Book",
+    "button": "DOWNLOAD",
+    "url": "https://www.dropbox.com/scl/fi/aiq6qis18r10bpibygcit/ZEZRO-V-Ver4-1.pdf?rlkey=lkvde4l6zpr7smqompydbulay&dl=0",
+    "image": "/images/sections/zezro.jpg"
+  },
+  "public": {
+    "title": "PHỤC VỤ CỘNG ĐỒNG",
+    "subtitle": "Sống là để chia sẻ",
+    "background": "/images/sections/public.jpg",
+    "projects": [
+      {
+        "title": "TRO CỐT",
+        "subtitle": "Kính nhớ tổ tiên",
+        "body": "<p>Đây là dự án phi lợi nhuận với mục đích cải tạo việc mai táng tại Việt Nam theo hướng hiện đại nhằm giúp người sống nâng cao điều kiện lưu trữ tro cốt và thờ cúng mọi lúc mọi nơi, qua đó gián tiếp nâng cao về đạo đức của con người thông qua việc hướng về cha mẹ, ông bà tổ tiên.</p>",
+        "image": "/images/projects/Kieu_Tron_preview_feslzd.jpg"
+      },
+      {
+        "title": "LẬP KẾ HOẠCH",
+        "subtitle": "Hiểu bản thân trước khi hiểu thế giới",
+        "body": "<p>Học sinh và thế hệ trẻ ở Việt Nam đa phần bị mất định hướng, không biết mình thích gì, mình sẽ theo đuổi cái gì, không biết đi đâu về đâu và đa phần trông chờ vào sự may mắn. Đó chính là hệ quả của việc thiếu KẾ HOẠCH do tư duy giáo dục từ nhỏ mang lại.Tôi đang ấp ủ và mong muốn viết một bộ sách LẬP KẾ HOẠCH cho mọi lứa tuổi, bắt đầu từ những thói quen đơn giản nhất đến kế hoạch cuộc đời.Sau này có thể áp dụng trở thành môn học bắt buộc ở mọi lớp như môn Toán.</p>",
+        "image": "/images/projects/lion_cat_preview_ddd0ly.png"
+      },
+      {
+        "title": "VORTEX",
+        "subtitle": "Trường học",
+        "body": "<p>Đây là mô hình trường học mang tên Vortex. Một mô hình giáo dục riêng - đa tầng, kết hợp với môn học Lập kế hoạch giúp phát triển tối đa khả năng trong mỗi con người. Trong đó, việc tập trung tối đa cho sự phát triển của trẻ nhỏ là yếu tố cốt lõi trong mô hình giáo dục này. </p>",
+        "image": "/images/projects/7_preview_n66kha.jpg"
+      }
+    ]
+  },
+  "contact": {
+    "title": "LIÊN HỆ",
+    "email": "quangsangdo@gmail.com",
+    "background": "/images/sections/contact.jpg"
+  },
+  "social": [
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/quang.s.do.5?ref=bookmarks"
+    },
+    {
+      "name": "Twitter",
+      "url": "https://twitter.com/quangsangdo"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/do-quang-sang-64aa4b5a?trk=nav_responsive_tab_profile_pic"
+    }
+  ],
+  "socialTitle": "Stay in touch"
+}
