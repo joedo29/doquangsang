@@ -420,6 +420,7 @@ const formAction = formspreeId ? `https://formspree.io/f/${formspreeId}` : undef
     font-size: 28px;
     line-height: 1;
     cursor: pointer;
+    z-index: 1;
   }
   .lb-close:hover,
   .lb-nav:hover {
@@ -445,6 +446,7 @@ const formAction = formspreeId ? `https://formspree.io/f/${formspreeId}` : undef
     color: var(--on-dark-muted);
     font-size: 0.85rem;
     margin: 0;
+    pointer-events: none; /* never cover the nav buttons it sits beside on mobile */
   }
   @media (max-width: 640px) {
     .lb-nav {
